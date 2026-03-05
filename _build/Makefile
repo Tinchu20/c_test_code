@@ -50,6 +50,8 @@ $(DIR_OBJ)/%.o : $(DIR_CODE)/%.c
 
 clean :
 	$(RM) $(DIR_BIN) $(DIR_OBJ)
+	@[ -d ../.settings ] && $(RM) ../.settings/* || true
+	@echo
 
 run :
 	$(TARGET)
